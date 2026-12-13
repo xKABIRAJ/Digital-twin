@@ -1,0 +1,338 @@
+{
+  "maleFacePos": [
+    0,
+    13437
+  ],
+  "maleFaceNormal": [
+    26874,
+    13437
+  ],
+  "maleFaceUv": [
+    53748,
+    8958
+  ],
+  "maleFaceIndex": [
+    71664,
+    25560
+  ],
+  "maleFaceAO": [
+    122784,
+    4479
+  ],
+  "maleFaceBlink": [
+    131742,
+    13437
+  ],
+  "maleFaceTalk": [
+    158616,
+    13437
+  ],
+  "maleFaceSmile": [
+    185490,
+    13437
+  ],
+  "maleEyesPos": [
+    212364,
+    288
+  ],
+  "maleEyesNormal": [
+    212940,
+    288
+  ],
+  "maleEyesUv": [
+    213516,
+    192
+  ],
+  "maleEyesIndex": [
+    213900,
+    516
+  ],
+  "maleeyebrow001Pos": [
+    214932,
+    378
+  ],
+  "maleeyebrow001Normal": [
+    215688,
+    378
+  ],
+  "maleeyebrow001Uv": [
+    216444,
+    252
+  ],
+  "maleeyebrow001Index": [
+    216948,
+    576
+  ],
+  "maleeyelashes01Pos": [
+    218100,
+    750
+  ],
+  "maleeyelashes01Normal": [
+    219600,
+    750
+  ],
+  "maleeyelashes01Uv": [
+    221100,
+    500
+  ],
+  "maleeyelashes01Index": [
+    222100,
+    1104
+  ],
+  "maleeyelashes01Blink": [
+    224308,
+    750
+  ],
+  "maleshort01Pos": [
+    225808,
+    9531
+  ],
+  "maleshort01Normal": [
+    244870,
+    9531
+  ],
+  "maleshort01Uv": [
+    263932,
+    6354
+  ],
+  "maleshort01Index": [
+    276640,
+    11034
+  ],
+  "maleshort02Pos": [
+    298708,
+    6183
+  ],
+  "maleshort02Normal": [
+    311074,
+    6183
+  ],
+  "maleshort02Uv": [
+    323440,
+    4122
+  ],
+  "maleshort02Index": [
+    331684,
+    10032
+  ],
+  "maleshort04Pos": [
+    351748,
+    2973
+  ],
+  "maleshort04Normal": [
+    357694,
+    2973
+  ],
+  "maleshort04Uv": [
+    363640,
+    1982
+  ],
+  "maleshort04Index": [
+    367604,
+    3150
+  ],
+  "TrousersPos": [
+    373904,
+    2913
+  ],
+  "TrousersNormal": [
+    379730,
+    2913
+  ],
+  "TrousersUv": [
+    385556,
+    1942
+  ],
+  "TrousersIndex": [
+    389440,
+    5136
+  ],
+  "SneakersPos": [
+    399712,
+    2154
+  ],
+  "SneakersNormal": [
+    404020,
+    2154
+  ],
+  "SneakersUv": [
+    408328,
+    1436
+  ],
+  "SneakersIndex": [
+    411200,
+    3840
+  ],
+  "maleHandPos": [
+    418880,
+    5745
+  ],
+  "maleHandNormal": [
+    430370,
+    5745
+  ],
+  "maleHandUv": [
+    441860,
+    3830
+  ],
+  "maleHandIndex": [
+    449520,
+    10020
+  ],
+  "maleHandJoints": [
+    469560,
+    45
+  ],
+  "maleHandSkin": [
+    469650,
+    7660
+  ],
+  "maleHandWeight": [
+    484970,
+    7660
+  ],
+  "femaleFacePos": [
+    500290,
+    13695
+  ],
+  "femaleFaceNormal": [
+    527680,
+    13695
+  ],
+  "femaleFaceUv": [
+    555070,
+    9130
+  ],
+  "femaleFaceIndex": [
+    573330,
+    26064
+  ],
+  "femaleFaceAO": [
+    625458,
+    4565
+  ],
+  "femaleFaceBlink": [
+    634588,
+    13695
+  ],
+  "femaleFaceTalk": [
+    661978,
+    13695
+  ],
+  "femaleFaceSmile": [
+    689368,
+    13695
+  ],
+  "femaleEyesPos": [
+    716758,
+    288
+  ],
+  "femaleEyesNormal": [
+    717334,
+    288
+  ],
+  "femaleEyesUv": [
+    717910,
+    192
+  ],
+  "femaleEyesIndex": [
+    718294,
+    516
+  ],
+  "femaleeyebrow005Pos": [
+    719326,
+    378
+  ],
+  "femaleeyebrow005Normal": [
+    720082,
+    378
+  ],
+  "femaleeyebrow005Uv": [
+    720838,
+    252
+  ],
+  "femaleeyebrow005Index": [
+    721342,
+    576
+  ],
+  "femaleeyelashes01Pos": [
+    722494,
+    750
+  ],
+  "femaleeyelashes01Normal": [
+    723994,
+    750
+  ],
+  "femaleeyelashes01Uv": [
+    725494,
+    500
+  ],
+  "femaleeyelashes01Index": [
+    726494,
+    1104
+  ],
+  "femaleeyelashes01Blink": [
+    728702,
+    750
+  ],
+  "femalebob01Pos": [
+    730202,
+    17883
+  ],
+  "femalebob01Normal": [
+    765968,
+    17883
+  ],
+  "femalebob01Uv": [
+    801734,
+    11922
+  ],
+  "femalebob01Index": [
+    825578,
+    25422
+  ],
+  "femaleponytail01Pos": [
+    876422,
+    12147
+  ],
+  "femaleponytail01Normal": [
+    900716,
+    12147
+  ],
+  "femaleponytail01Uv": [
+    925010,
+    8098
+  ],
+  "femaleponytail01Index": [
+    941206,
+    16056
+  ],
+  "femaleHandPos": [
+    973318,
+    5733
+  ],
+  "femaleHandNormal": [
+    984784,
+    5733
+  ],
+  "femaleHandUv": [
+    996250,
+    3822
+  ],
+  "femaleHandIndex": [
+    1003894,
+    10002
+  ],
+  "femaleHandJoints": [
+    1023898,
+    45
+  ],
+  "femaleHandSkin": [
+    1023988,
+    7644
+  ],
+  "femaleHandWeight": [
+    1039276,
+    7644
+  ]
+}

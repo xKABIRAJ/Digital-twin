@@ -1,0 +1,25 @@
+{
+  "name": "hkust-gz-campus-walk",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node tools/offline.mjs",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "bake": "node tools/ground-light.mjs && node tools/volume.mjs && node tools/bake.mjs",
+    "screenshots": "node tools/screenshots.mjs",
+    "tour": "node tools/tour.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "playwright-core": "1.66.0",
+    "typescript": "6.0.3",
+    "vite": "8.4.2"
+  }
+}

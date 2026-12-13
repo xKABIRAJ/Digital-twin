@@ -1,0 +1,75 @@
+香港科技大学（广州）校园漫游  /  HKUST(GZ) Campus Walk
+
+公开参考资料
+香港科技大学（广州）校园相册
+https://www.hkust-gz.edu.cn/zh/campus-life/photo-gallery/?variant=zh-cn
+香港科技大学（广州）校园设计
+https://www.hkust-gz.edu.cn/zh/about/campus-design/?variant=zh-cn
+香港科技大学（广州）体育设施、场馆航拍与校门照片
+https://www.hkust-gz.edu.cn/zh/campus-life/facilities-services/sports-facilities/?variant=zh-cn
+https://material.hkust-gz.edu.cn/wp-content/uploads/sites/2/2024/05/体育场馆-scaled.jpg
+https://material.hkust-gz.edu.cn/wp-content/uploads/sites/2/2025/12/HKUSTGZ-scaled.jpg
+方位参考  World Imagery — Esri, Vantor, Earthstar Geographics, and the GIS User Community
+https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9
+外景和配套示意地图为压缩后的近似布局，仅供游戏体验。未收录学校摄影原图和卫星影像。
+大学名称、标识及校园建筑相关权益归各自权利人所有。本作品为非官方项目。
+
+Rendering
+Three.js   https://threejs.org/   MIT   See THREE-LICENSE.txt.
+
+Material scans from Poly Haven, CC0 1.0
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+The source maps were resized and compressed as WebP and are shaded in game.
+
+Charlotte Baglioni
+https://polyhaven.com/a/concrete_pavement
+https://polyhaven.com/a/leafy_grass
+https://polyhaven.com/a/japanese_camphor_bark
+https://polyhaven.com/a/palm_bark
+Amal Kumar
+https://polyhaven.com/a/granite_tile_04
+https://polyhaven.com/a/brushed_concrete_04
+Dimitrios Savva
+https://polyhaven.com/a/clean_asphalt
+Dimitrios Savva, Rico Cilliers
+https://polyhaven.com/a/wood_table_001
+colormass, Rico Cilliers
+https://polyhaven.com/a/cotton_jersey
+https://polyhaven.com/a/denim_fabric_05
+https://polyhaven.com/a/knitted_fleece
+
+
+Sky light and panoramas from Poly Haven, CC0 1.0
+The upper hemispheres were extracted from 4K HDR panoramas, encoded
+logarithmically and graded separately for daylight, sunset and moonlight.
+Greg Zaal (original), Jarod Guest (sky edits)
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+https://polyhaven.com/a/kloppenheim_07_puresky
+Dimitrios Savva (photography), Greg Zaal (processing), Jarod Guest (sky edits)
+https://polyhaven.com/a/belfast_sunset_puresky
+
+Leaf and flower textures from Poly Haven, CC0 1.0
+Diffuse and alpha samples were arranged into new sprays for animated plants.
+Rob Tuytel (scanning and processing), Rico Cilliers (cleanup and processing)
+https://polyhaven.com/a/island_tree_01
+Rico Cilliers, Rob Tuytel (guidance)
+https://polyhaven.com/a/jacaranda_tree
+Rico Cilliers
+https://polyhaven.com/a/shrub_04
+James Ray Cock (modeling), Jenelle van Heerden (photography)
+https://polyhaven.com/a/flower_gazania
+
+Character assets from MakeHuman, CC0 1.0
+https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+https://creativecommons.org/publicdomain/zero/1.0/
+MakeHuman Team and contributors. The game uses fitted and adapted parts of
+the bundled art assets. It includes no MakeHuman software or source code.
+Head and hand surfaces, young adult targets, eye closure, mouth opening and
+smile shapes, low-poly eyes and brown eye texture, skin islands for faces and
+hands, eyebrow001/005, eyelashes01, short01/02/04, bob01, ponytail01,
+the jeans from male_casualsuit02 and shoes05 were adapted to the game's rigs.
+Finger skinning uses adapted CC0 weights by Data Collection AB, Joel Palmius
+and Jonas Hauquier from makehuman/data/rigs/default_weights.mhw.
+The students, their outfits and the interactions are fictional.

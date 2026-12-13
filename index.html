@@ -1,0 +1,24 @@
+ww<!DOCTYPE html>
+<hwdwddtml lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#215581">
+    <link rel="icon" href="/src/art/bird.svg" type="image/svg+xml">
+    <title>香港科技大学（广州） · 校园漫游</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game" tabindex="0" aria-label="第三人称校园漫游，WASD 或方向键移动，点击后移动鼠标环视，Esc 释放鼠标"></canvas>
+      <div id="hud" hidden></div>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <div id="loading" role="status">
+        <img src="/src/art/bird.svg" alt="" width="58" height="68">
+        <b>香港科技大学（广州）</b>
+        <span>正在载入校园</span>
+        <div id="loading-track"></div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
